@@ -1,11 +1,11 @@
 {
-  "versionCode": 107,
-  "versionName": "2.4.65",
+  "versionCode": 108,
+  "versionName": "2.4.66",
   "apkUrl": "AndroidCalendar.apk.b64.part00",
   "parts": [
     "AndroidCalendar.apk.b64.part00"
   ],
   "encoding": "base64",
-  "sha256": "af0fd985b65f48816d47401918a945cecd9825ffd992e7bbc36e3f17f5b2a9c1",
-  "notes": "檢查更新跟返版本來源：直裝版照舊查 GitHub；介面配合 Play 版改用 Play 商店檢查"
+  "sha256": "344a78e5de9035c7158a81714d62a3e72d37b552ec42ac771ec8461fe7554536",
+  "notes": "月檢視長按行程可直接編輯／刪除；行程詳情彈窗加刪除掣；刪除前會再問確認"
 }
