@@ -1,11 +1,11 @@
 {
-  "versionCode": 106,
-  "versionName": "2.4.64",
+  "versionCode": 107,
+  "versionName": "2.4.65",
   "apkUrl": "AndroidCalendar.apk.b64.part00",
   "parts": [
     "AndroidCalendar.apk.b64.part00"
   ],
   "encoding": "base64",
-  "sha256": "b277389325fa0ae078ebc5e68a3760ffabb013627055b0e68deda98575aa1741",
-  "notes": "同步修正：新增／修改／刪除行程後即刻要求系統同步，㩒同步掣亦會真正要求同步，行程更快出到電腦 Google 日曆"
+  "sha256": "af0fd985b65f48816d47401918a945cecd9825ffd992e7bbc36e3f17f5b2a9c1",
+  "notes": "檢查更新跟返版本來源：直裝版照舊查 GitHub；介面配合 Play 版改用 Play 商店檢查"
 }
