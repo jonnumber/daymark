@@ -1,11 +1,11 @@
 {
-  "versionCode": 104,
-  "versionName": "2.4.62",
+  "versionCode": 105,
+  "versionName": "2.4.63",
   "apkUrl": "AndroidCalendar.apk.b64.part00",
   "parts": [
     "AndroidCalendar.apk.b64.part00"
   ],
   "encoding": "base64",
-  "sha256": "c5f6bab0314e940ac517b44148b1cf7b981ba8bcea46e0ddd5e44f72cf4304b1",
-  "notes": "私隱清理：移除全部個人預載資料、關閉自動備份；戶口頁改為說明文字（App 直接用手機登入嘅戶口）"
+  "sha256": "4c2781c9432b7388680fdb65d8b21a0866fd236849d056f7e47f899dc930b1c6",
+  "notes": "戶口頁加「去手機設定加戶口」掣：一㩒跳去手機設定加戶口；Play 裝置支援修正（GPS 改為非必需）"
 }
